@@ -1,387 +1,99 @@
----
-layout: default
-title: Datenschutzerklärung
----
-
 # Datenschutzerklärung – Aufgabenmanager
 
+Stand: 24. Oktober 2026
 
-**Stand: 21. August 2026**
+## Kurz erklärt
 
----
+Aufgabenmanager: Offline speichert deine Eingaben lokal und funktioniert ohne Konto und Internetverbindung. Die App hat keine INTERNET-Berechtigung, keine Werbung und keine eingebauten Tracking- oder Analyse-SDKs. IT.nativ erhält deine Aufgaben nicht automatisch.
 
-## Vorbemerkung: wie dieses Dokument aufgebaut ist
+Trotzdem können Daten das Gerät verlassen: durch Android-Sicherung und Geräteübertragung, durch selbst gewählte Sicherungsziele, beim Besuch der Website oder beim Kontakt mit dem Anbieter. Google Play verarbeitet Daten für Vertrieb, Kauf, Rezensionen und technische Auswertungen. Diese Vorgänge sind unten getrennt beschrieben.
 
-Art. 12 Abs. 1 DSGVO verlangt, die Informationen nach Art. 13 DSGVO „in präziser,
-transparenter, verständlicher und leicht zugänglicher Form in einer klaren und
-einfachen Sprache" zu übermitteln. Beides zugleich — vollständig **und** verständlich —
-lässt sich am ehesten durch eine gestufte Darstellung erreichen: eine Zusammenfassung
-für den ersten Zugriff, darunter die vollständigen Pflichtangaben.
+## 1. Anbieter und Datenschutzkontakt
 
-Maßgeblich sind stets die Abschnitte 1 bis 12; die Zusammenfassung dient allein der
-Orientierung und schränkt sie nicht ein.
+Für diese Website sowie die eigene Bearbeitung von Supportanfragen und zugänglichen Play-Rückmeldungen verantwortlich:
 
----
-
-## Zusammenfassung
-
-Die Anwendung speichert sämtliche Eingaben ausschließlich lokal auf dem Endgerät. Sie
-unterhält weder Nutzerkonten noch eine Serveranbindung und verfügt nicht über die
-Android-Berechtigung `INTERNET`. Diese Aussage ist nicht auf Vertrauen angewiesen: Das
-Fehlen der Berechtigung lässt sich jederzeit unter *Einstellungen ▸ Apps ▸
-Aufgabenmanager ▸ Berechtigungen* überprüfen und ist im Anwendungspaket technisch
-nachweisbar.
-
-Gleichwohl fallen an drei Stellen personenbezogene Daten an, für die der unter Ziffer 1
-Genannte datenschutzrechtlich einzustehen hat:
-
-| | Vorgang | Abschnitt |
-|---|---|---|
-| 1 | Google Play übermittelt dem Verantwortlichen Nutzungsstatistiken, Fehlerberichte und **Rezensionen einschließlich Kontoname und Profilbild** | 4 |
-| 2 | Die Spracheingabe — standardmäßig deaktiviert — übergibt die Aufnahme der Spracherkennung des Endgeräts | 5 |
-| 3 | Eine Kontaktaufnahme per E-Mail enthält naturgemäß Absenderangaben | 6 |
-
----
-
-## 1. Verantwortlicher
-
-Verantwortlicher im Sinne des Art. 4 Nr. 7 DSGVO ist:
-
-```
-Efkan Balikci
-Droopweg 11
-20537 Hamburg
-Deutschland
-
+IT.nativ
+Inh. / Owner: Efkan Balikci
+Marienstraße 12
+27283 Verden
+Deutschland / Germany
 E-Mail: efkan.balikci89@gmail.com
-```
-
-Ein Datenschutzbeauftragter wurde nicht benannt. Eine Benennungspflicht besteht nicht:
-Die Voraussetzungen des Art. 37 Abs. 1 DSGVO liegen ersichtlich nicht vor, und auch die
-Schwelle des § 38 Abs. 1 BDSG — in der Regel mindestens zwanzig ständig mit der
-automatisierten Verarbeitung beschäftigte Personen — wird nicht erreicht.
+Telefon / Phone: 015679695729
 
----
+Die folgenden Hinweise betreffen die aktuelle App ohne eigenen Serverdienst. Ein künftiger Server oder eine neue Kontaktadresse ist noch nicht Bestandteil dieses Angebots.
 
-## 2. Die auf dem Endgerät gespeicherten Daten
+## 2. Lokale App-Daten und berufliche Nutzung
 
-Sämtliche Eingaben verbleiben in einer Datenbank im geschützten Anwendungsverzeichnis,
-auf das nach dem Berechtigungsmodell von Android ausschließlich diese Anwendung
-zugreifen kann. Erfasst werden:
+Die App verarbeitet Aufgaben, Termine, Erinnerungen, Notizen, Teilschritte, Vorlagen, Container, Kalenderblöcke, Timer- und Fortschrittsdaten sowie Einstellungen. Freitexte können persönliche, berufliche oder sensible Angaben enthalten. Diese Daten liegen in der lokalen Datenbank und in Einstellungsdateien im privaten App-Verzeichnis. Android schützt dieses Verzeichnis durch die App-Sandbox. Die App bietet keine zusätzliche eigene Verschlüsselung der Datenbank an; Gerätesperre, Systemverschlüsselung und der Zustand des Geräts bestimmen den weiteren Schutz.
 
-* Aufgaben, Termine, Erinnerungen, Notizen und Teilschritte nebst allen zugehörigen
-  Angaben — Bezeichnungen, Fristen, geschätzte Dauer, Bewertungen, Freitexte;
-* Container („Arbeit", „Privat" …), Zeitblöcke des Kalenders sowie Einträge des Timers;
-* die vorgenommenen Einstellungen.
+Die App sendet diese Inhalte nicht an IT.nativ. Ein vom Anbieter betriebener Server, eine Registrierung oder eine automatische Synchronisierung mit dem Anbieter existiert nicht. Inhalte können durch Widgets und Benachrichtigungen auch außerhalb der geöffneten App sichtbar werden, beispielsweise auf dem Start- oder Sperrbildschirm. Prüfe die Anzeige- und Sperrbildschirmeinstellungen deines Geräts.
 
-**Diese Daten werden vom Verantwortlichen nicht verarbeitet.** Sie verlassen das
-Endgerät nicht; eine technische Schnittstelle, über die sie ihn erreichen könnten,
-besteht nicht.
+Die Haushaltsausnahme nach Art. 2 Abs. 2 Buchstabe c DSGVO kann bei ausschließlich persönlicher oder familiärer Nutzung gelten. Sie gilt nicht pauschal für berufliche Kunden-, Beschäftigten- oder Patientendaten. Wenn du solche Daten einträgst, musst du die Zulässigkeit, Zugriffsrechte und Sicherungswege für deinen Einsatzzweck selbst prüfen. Die Bereitstellung der App verschafft IT.nativ keinen Zugriff auf diese lokalen Inhalte.
 
-**Rechtliche Einordnung.** Die Verarbeitung dieser Daten erfolgt durch die betroffene
-Person selbst, auf ihrem eigenen Gerät und zu ausschließlich persönlichen Zwecken. Nach
-Art. 2 Abs. 2 lit. c DSGVO — der sogenannten Haushaltsausnahme — findet die Verordnung
-auf eine solche Verarbeitung keine Anwendung. Der Verantwortliche ist insoweit weder
-Verantwortlicher noch Auftragsverarbeiter; er stellt lediglich das Werkzeug bereit.
-
-Die Anwendung bindet keine Analyse-, Werbe- oder Tracking-Bibliotheken ein. Sie erzeugt
-keine Gerätekennung, keine Werbe-ID, kein Nutzungsprotokoll und keine eigene
-Fehlerberichterstattung.
-
-**Speicherdauer.** Es findet keine automatische Löschung statt; die Daten bleiben
-erhalten, solange die betroffene Person sie behält. Mit der Deinstallation der Anwendung
-oder dem Löschen der Anwendungsdaten über die Systemeinstellungen werden sie
-vollständig entfernt.
-
----
-
-## 3. Berechtigungen und ihre Erforderlichkeit
-
-| Berechtigung | Zweck und Erforderlichkeit |
-|---|---|
-| `POST_NOTIFICATIONS` | Anzeige von Fristmeldungen und Timer-Signalen. Wird ab Android 13 erst zur Laufzeit erfragt, und zwar erst dann, wenn Erinnerungen aktiviert werden. |
-| `VIBRATE` | Haptisches Signal beim Ablauf eines Timers. |
-| `USE_EXACT_ALARM` bzw. `SCHEDULE_EXACT_ALARM` | Timer und Fristerinnerungen müssen minutengenau auslösen. Ungenaue Alarme verschiebt Android um bis zu eine Stunde, was den Zweck der Funktion entwertet. |
-| `RECEIVE_BOOT_COMPLETED` | Wiederherstellung geplanter Erinnerungen nach einem Neustart. Systemalarme werden beim Herunterfahren verworfen. |
-| `RECORD_AUDIO` | Ausschließlich für die freiwillige Spracheingabe; wird erst beim erstmaligen Diktieren erfragt. |
-
-**Nicht angefordert wird die Berechtigung `INTERNET`.** Ohne sie ist der Anwendung jede
-Netzwerkkommunikation technisch verwehrt — auch eine unbeabsichtigte und auch eine
-infolge eines Programmierfehlers.
-
-Fristmeldungen und Timer werden als Alarme des Betriebssystems geplant. Die Anwendung
-übergibt dem System hierfür einen Zeitpunkt und einen Anzeigetext; beides verbleibt auf
-dem Endgerät.
-
----
-
-## 4. Datenübermittlung über Google Play
-
-Dies ist der einzige Vorgang, bei dem der Verantwortliche regelmäßig Kenntnis von
-personenbezogenen Daten erlangt. Er wird deshalb im Folgenden vollständig
-aufgeschlüsselt.
-
-### 4.1 Ausgangslage und Rollenverteilung
-
-Der Vertrieb der Anwendung erfolgt über Google Play, betrieben von der **Google Ireland
-Limited**, Gordon House, Barrow Street, Dublin 4, Irland. Google stellt Entwicklern in
-der Play Console Auswertungen bereit. Diese Bereitstellung erfolgt **ohne Zutun und ohne
-Abschaltmöglichkeit des Verantwortlichen**; sie ist Bestandteil des Vertriebsverhältnisses
-zwischen ihm und Google.
-
-Für die Erhebung dieser Daten und für den Betrieb der Bewertungsfunktion bestimmt
-**Google** Zwecke und Mittel und ist insoweit Verantwortlicher im Sinne des Art. 4 Nr. 7
-DSGVO. Für die anschließende eigene Verwendung der ihm zugänglich gemachten Angaben —
-also für das Zurkenntnisnehmen und Beantworten — ist der unter Ziffer 1 Genannte
-eigenständig verantwortlich. Eine gemeinsame Verantwortlichkeit nach Art. 26 DSGVO
-besteht nach hiesiger Einschätzung nicht, da er auf die Ausgestaltung des
-Bewertungssystems keinerlei Einfluss nimmt.
-
-### 4.2 Die drei Datenkategorien und ihre rechtliche Einordnung
-
-**a) Nutzungsstatistiken** — Installationen, Aktualisierungen, Deinstallationen, Land,
-Sprache, Gerätemodell, Android-Version.
-
-Google stellt diese Angaben nach eigener Darstellung ausschließlich **zusammengefasst und
-anonymisiert** bereit; einzelne Personen sind daraus nicht bestimmbar. Auf anonyme
-Informationen findet die Verordnung nach Erwägungsgrund 26 Satz 5 DSGVO keine Anwendung.
-Eine Rechtsgrundlage ist insoweit nicht erforderlich.
+Die Sortierung erfolgt auf dem Gerät anhand deiner Angaben. Sie ist ein veränderbarer Vorschlag und trifft durch IT.nativ keine rechtlich oder ähnlich erheblich wirkende Entscheidung über dich.
 
-**b) Technische Fehlerberichte** — Abstürze, ANRs, Stapelabbilder (*stack traces*),
-Angaben zu Gerät und Systemversion.
-
-Diese Berichte sind darauf angelegt, den Fehlerort zu bezeichnen, nicht die Person. Ein
-Personenbezug lässt sich mit den dem Verantwortlichen zur Verfügung stehenden Mitteln
-nicht herstellen; im Sinne des Art. 4 Nr. 5 DSGVO handelt es sich allenfalls um
-pseudonyme Daten in der Sphäre Googles. Der Verantwortliche verwendet sie ausschließlich
-zur Fehlerbehebung.
-
-**c) Bewertungen und Rezensionen** — **hier liegt unzweifelhaft ein Personenbezug vor.**
-
-Verfasst eine Person eine Rezension, so werden dem Verantwortlichen der Name des
-Google-Kontos, das Profilbild, der Bewertungstext, die Sternebewertung, der Zeitpunkt,
-die zum Bewertungszeitpunkt verwendete Anwendungsversion sowie allgemeine Geräteangaben
-zugänglich. Er kann die Rezension lesen und öffentlich beantworten.
-
-### 4.3 Rechtsgrundlage für Ziffer 4.2 lit. c
-
-Die Verarbeitung stützt sich auf **Art. 6 Abs. 1 UAbs. 1 lit. f DSGVO**. Die Vorschrift
-verlangt eine dreistufige Prüfung, die hier wie folgt ausfällt:
-
-**Erste Stufe — berechtigtes Interesse.** Der Verantwortliche hat ein Interesse daran,
-Rückmeldungen zu seiner Anwendung zur Kenntnis zu nehmen, gemeldete Fehler zu beheben und
-auf Kritik zu erwidern. Erwägungsgrund 47 DSGVO erkennt ausdrücklich an, dass ein
-berechtigtes Interesse auch in wirtschaftlichen oder organisatorischen Belangen des
-Verantwortlichen liegen kann.
-
-**Zweite Stufe — Erforderlichkeit.** Ein milderes, gleich wirksames Mittel ist nicht
-ersichtlich. Die Rezension erreicht den Verantwortlichen als Einheit aus Text und
-Urheberangabe; eine Kenntnisnahme des Inhalts ohne Kenntnisnahme des Namens ist ihm
-technisch nicht möglich, da er die Darstellung in der Play Console nicht bestimmt. Eine
-Antwort setzt zudem denknotwendig voraus, dass erkennbar bleibt, wem geantwortet wird.
-
-**Dritte Stufe — Abwägung.** Die entgegenstehenden Interessen der betroffenen Person
-überwiegen nicht. Wer eine öffentliche Rezension verfasst, tut dies in der erklärten
-Erwartung, gelesen zu werden; die Veröffentlichung geht auf seine eigene Entscheidung
-zurück. Die Angaben sind bereits öffentlich zugänglich, betreffen keine besonderen
-Kategorien nach Art. 9 DSGVO und lassen keine Rückschlüsse auf die in der Anwendung
-gespeicherten Inhalte zu. Der Verantwortliche legt keine eigenen Verzeichnisse an, führt
-die Angaben nicht mit anderen Datenbeständen zusammen und verwendet sie zu keinem
-weiteren Zweck. Die vernünftigen Erwartungen der betroffenen Person im Sinne des
-Erwägungsgrundes 47 Satz 3 DSGVO werden damit nicht enttäuscht.
-
-### 4.4 Empfänger und Speicherdauer
-
-**Empfänger** im Sinne des Art. 13 Abs. 1 lit. e DSGVO: keine. Eine Antwort des
-Verantwortlichen erscheint öffentlich unterhalb der Rezension in Google Play; eine
-Weitergabe an Dritte findet nicht statt.
-
-**Speicherdauer.** Rezensionen und Auswertungen werden bei Google vorgehalten, nicht beim
-Verantwortlichen. Dieser speichert sie nicht gesondert ab. Die Löschung der Rezension in
-Google Play — jederzeit durch die betroffene Person selbst möglich — entzieht ihm damit
-zugleich den Zugriff.
-
-### 4.5 Übermittlung in Drittländer
-
-Google verarbeitet Daten auch in den Vereinigten Staaten von Amerika. Die Zulässigkeit
-richtet sich nach Kapitel V der DSGVO.
-
-Die Europäische Kommission hat mit **Durchführungsbeschluss (EU) 2023/1795 vom
-10. Juli 2023** (bekanntgegeben unter C(2023) 4745) nach Art. 45 Abs. 3 DSGVO
-festgestellt, dass die Vereinigten Staaten für Organisationen, die nach dem **EU-US Data
-Privacy Framework** zertifiziert sind, ein angemessenes Schutzniveau gewährleisten. Eine
-Übermittlung an zertifizierte Empfänger bedarf danach keiner besonderen Genehmigung
-(Art. 45 Abs. 1 DSGVO). Ergänzend stützt Google sich auf Standarddatenschutzklauseln
-nach Art. 46 Abs. 2 lit. c DSGVO.
-
-**Der Vollständigkeit halber sei auf die Rechtsunsicherheit hingewiesen:** Eine
-Nichtigkeitsklage gegen diesen Beschluss hat das Gericht der Europäischen Union mit
-Urteil vom 3. September 2025 (Rechtssache **T-553/23**, *Latombe*) abgewiesen. Gegen
-dieses Urteil ist beim Gerichtshof der Europäischen Union ein Rechtsmittel anhängig
-(Rechtssache **C-703/25 P**). Bis zu einer anderslautenden Entscheidung oder einer
-Aufhebung durch die Kommission bleibt der Angemessenheitsbeschluss wirksam.
-
-Auf diese Übermittlung hat der Verantwortliche keinen Einfluss; sie vollzieht sich im
-Verhältnis zwischen der betroffenen Person und Google. Maßgeblich ist insoweit die
-[Datenschutzerklärung von Google](https://policies.google.com/privacy).
-
-### 4.6 Widerspruchsrecht — Hinweis nach Art. 21 Abs. 4 DSGVO
-
-> **Sie haben das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben,
-> jederzeit gegen die in Ziffer 4.2 lit. c beschriebene Verarbeitung Widerspruch nach
-> Art. 21 Abs. 1 DSGVO einzulegen.** Der Widerspruch ist formlos möglich, etwa per
-> E-Mail an die unter Ziffer 1 genannte Adresse. Der Verantwortliche verarbeitet die
-> betreffenden Daten sodann nicht mehr, es sei denn, er kann zwingende schutzwürdige
-> Gründe nachweisen, die Ihre Interessen, Rechte und Freiheiten überwiegen.
-
-Unabhängig davon können Sie Ihre Rezension jederzeit selbst in Google Play löschen.
-
-### 4.7 Vermeidbarkeit
-
-Wer eine Übermittlung an Google vollständig ausschließen möchte, bezieht die Anwendung
-nicht über Google Play. Auf ihre Funktionsfähigkeit wirkt sich dies nicht aus: Sie setzt
-keine Google-Dienste voraus.
-
----
-
-## 5. Spracheingabe
-
-**Die Funktion ist im Auslieferungszustand deaktiviert.** Wird sie unter *Einstellungen ▸
-Spracheingabe* aktiviert, übergibt die Anwendung die Aufnahme über die
-Android-Schnittstelle `SpeechRecognizer` an die auf dem Endgerät installierte
-Spracherkennung. Dabei handelt es sich um ein eigenständiges Programm in einem fremden
-Prozess; auf den meisten Geräten stammt es von Google.
-
-* Liegt ein **Offline-Sprachmodell** für die betreffende Sprache auf dem Endgerät vor,
-  verbleibt die Verarbeitung dort.
-* Andernfalls kann die Erkennung die Aufnahme an ihren eigenen Dienst übermitteln.
-  Hierfür gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
-* Die Anwendung holt hierzu **vor der erstmaligen Übermittlung** eine gesonderte
-  Bestätigung ein und speichert die Antwort.
-
-**Rechtsgrundlage** ist die Einwilligung nach **Art. 6 Abs. 1 UAbs. 1 lit. a DSGVO**,
-erteilt durch die Aktivierung der Funktion und die Bestätigung der genannten Rückfrage.
-Die Einwilligung ist freiwillig im Sinne des Art. 7 Abs. 4 DSGVO: Die Anwendung ist ohne
-sie uneingeschränkt nutzbar; die Spracheingabe ist ein zusätzlicher, kein
-voraussetzungsloser Weg.
-
-**Widerrufsrecht.** Nach **Art. 7 Abs. 3 DSGVO** kann die Einwilligung jederzeit unter
-*Einstellungen ▸ Spracheingabe* widerrufen werden. Der Widerruf wirkt für die Zukunft;
-die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung bleibt unberührt.
-
-Die Anwendung selbst überträgt nichts und kann es mangels Netzwerkberechtigung auch
-nicht. Sprachaufnahmen werden nicht gespeichert; übernommen wird allein der erkannte
-Text.
-
----
-
-## 6. Kontaktaufnahme per E-Mail
-
-Bei einer Kontaktaufnahme über die unter Ziffer 1 genannte Adresse verarbeitet der
-Verantwortliche die Absenderadresse, einen etwaig angegebenen Namen sowie den Inhalt der
-Nachricht.
-
-* **Zweck:** Bearbeitung und Beantwortung der Anfrage.
-* **Rechtsgrundlage:** **Art. 6 Abs. 1 UAbs. 1 lit. f DSGVO**; das berechtigte Interesse
-  besteht in der Beantwortung an ihn gerichteter Anfragen. Zielt die Anfrage auf einen
-  Vertragsschluss oder dessen Anbahnung, tritt **Art. 6 Abs. 1 UAbs. 1 lit. b DSGVO**
-  hinzu.
-* **Empfänger:** Die Nachricht wird technisch durch den Anbieter des Postfachs
-  verarbeitet (Google Ireland Limited, Dienst „Gmail"); im Übrigen keine.
-* **Speicherdauer:** bis zur abschließenden Bearbeitung und dem Wegfall eines
-  Aufbewahrungsgrundes, längstens zwölf Monate, sofern keine gesetzlichen
-  Aufbewahrungspflichten entgegenstehen.
-* **Widerspruchsrecht:** Es gilt der Hinweis unter Ziffer 4.6 entsprechend.
+## 3. Android-Sicherung und Gerätewechsel
 
----
+Die App erlaubt Android-Systembackups und Geräteübertragungen. Abhängig von Android-Version, Gerätehersteller und deinen Systemeinstellungen kann das Betriebssystem App-Daten in einem Sicherungsdienst, etwa bei Google, speichern oder auf ein anderes Gerät übertragen. Dafür benötigt die App selbst keine INTERNET-Berechtigung. Diese Sicherung ist unabhängig von der automatischen Dateisicherung in den App-Einstellungen.
 
-## 7. Keine automatisierte Entscheidungsfindung im Sinne des Art. 22 DSGVO
+Die aktuellen App-Regeln schließen Datenbanken und SharedPreferences ein. Einstellungen, die als DataStore-Dateien gespeichert sind, sind darüber nicht ausdrücklich eingeschlossen. Eine vollständige Wiederherstellung sämtlicher Einstellungen durch Android wird deshalb nicht zugesagt. Die Dateisicherung in der App ist ein eigener Weg.
 
-Die Anwendung errechnet aus den Eingaben eine Rangfolge der Aufgaben. Eine automatisierte
-Entscheidung im Einzelfall im Sinne des **Art. 22 Abs. 1 DSGVO** liegt darin nicht:
+IT.nativ erhält keinen Zugriff auf die Android-Sicherung. Umfang, Zeitpunkt, Verschlüsselung, Aufbewahrung und Löschung hängen vom System und Sicherungsanbieter ab. Prüfe sie in den Android-Einstellungen unter Sicherung und beim jeweiligen Anbieter. Auch eine Installation außerhalb von Google Play schließt diese Datenwege nicht aus.
 
-Die Berechnung erfolgt ausschließlich lokal, betrifft allein die eigenen Eintragungen der
-betroffenen Person, entfaltet keine rechtliche Wirkung und beeinträchtigt sie auch nicht
-in ähnlicher Weise erheblich. Das Ergebnis ist ein Vorschlag; die Gewichtung der
-Kriterien lässt sich verändern, die Rangfolge jederzeit von Hand festlegen, und die
-Herleitung ist über die Aufschlüsselung im Einzelnen nachvollziehbar.
+## 4. Sicherungsdateien und Löschung
 
----
+Unter Sichern & Wiederherstellen kannst du eine JSON-Datei erstellen und wieder einspielen. Auch eine automatische Dateisicherung in einem gewählten Ordner ist möglich; die App prüft den eingestellten Takt beim Öffnen und sichert dafür nicht unabhängig im Hintergrund. Diese Dateien sind lesbar und nicht durch die App verschlüsselt. Freitexte können auch vertrauliche Angaben oder von dir eingetragene Zugangsdaten enthalten. Wähle einen geschützten Speicherort und gib Dateien nur bewusst weiter.
 
-## 8. Erforderlichkeit der Bereitstellung (Art. 13 Abs. 2 lit. e DSGVO)
+Ein über den Android-Dateidialog gewählter Cloud- oder Dokumentenanbieter kann Dateien übertragen und verarbeiten. Dessen Bedingungen gelten zusätzlich. Die App benötigt hierfür keine eigene Netzwerkberechtigung. Die lokale automatische Sicherungseinstellung steuert nicht das Android-Systembackup.
 
-Es besteht weder eine gesetzliche noch eine vertragliche Verpflichtung zur
-Bereitstellung personenbezogener Daten. Die Anwendung lässt sich vollumfänglich nutzen,
-ohne dass der Verantwortliche oder ein Dritter hiervon Kenntnis erlangt. Wer weder eine
-Rezension verfasst noch die Spracheingabe aktiviert noch den Verantwortlichen
-kontaktiert, hinterlässt bei ihm nichts als eine Ziffer in einer anonymen
-Installationsstatistik.
+Einträge bleiben gespeichert, bis du sie löschst. Das Leeren des App-Speichers oder Deinstallieren entfernt den lokalen App-Bestand. Bereits exportierte Dateien, Kopien auf anderen Geräten und Sicherungen bei einem System- oder Cloud-Anbieter werden dadurch nicht automatisch gelöscht. Entferne sie zusätzlich dort. Eine spätere Android-Wiederherstellung kann alte Inhalte zurückbringen. Lokale Änderungen oder Löschungen werden dem Anbieter nicht gemeldet.
 
----
+## 5. Berechtigungen und externe Programme
 
-## 9. Rechte der betroffenen Person
+POST_NOTIFICATIONS dient Benachrichtigungen, VIBRATE den haptischen Signalen, SCHEDULE_EXACT_ALARM der Planung genauer Alarme und RECEIVE_BOOT_COMPLETED ihrer Neuplanung nach einem Neustart. Ob Meldungen sichtbar werden, hängt auch von deiner Freigabe und den Energie- und Benachrichtigungseinstellungen ab. Bei fehlender Erlaubnis für genaue Alarme können Meldungen verspätet eintreffen; eine feste maximale Verzögerung wird nicht zugesagt.
 
-Es bestehen die folgenden Rechte, die formlos gegenüber dem unter Ziffer 1 Genannten
-geltend gemacht werden können:
+Die Widget-/Hintergrundbibliotheken bringen WAKE_LOCK, ACCESS_NETWORK_STATE und FOREGROUND_SERVICE mit. Sie dienen Hintergrundarbeit und Systemintegration. Die App besitzt trotzdem keine INTERNET-Berechtigung. INTERNET und RECORD_AUDIO werden nicht angefordert; die eingebaute Spracheingabe ist nicht verfügbar. Eine von dir verwendete Tastatur oder deren Diktierfunktion ist ein separates Programm mit eigenen Datenschutzbedingungen.
 
-* **Auskunft** über die verarbeiteten Daten (Art. 15 DSGVO),
-* **Berichtigung** unrichtiger Daten (Art. 16 DSGVO),
-* **Löschung** (Art. 17 DSGVO),
-* **Einschränkung der Verarbeitung** (Art. 18 DSGVO),
-* **Datenübertragbarkeit** (Art. 20 DSGVO),
-* **Widerspruch** (Art. 21 DSGVO — siehe den gesonderten Hinweis unter Ziffer 4.6),
-* **Widerruf einer Einwilligung** (Art. 7 Abs. 3 DSGVO — siehe Ziffer 5).
+Das Öffnen eines Website-Links oder eines E-Mail-Programms startet ein externes Programm. Erst durch deine Nutzung dieses Programms können entsprechende Verbindungen entstehen. Die fehlende INTERNET-Berechtigung der App verhindert diese System- und Fremdprogramme nicht.
 
-**Für die in der Anwendung gespeicherten Daten bedarf es hierzu keiner Mitwirkung des
-Verantwortlichen**, da diese seiner Verfügungsgewalt entzogen sind:
+## 6. Google Play, Käufe und Rezensionen
 
-* *Auskunft und Datenübertragbarkeit:* Die Funktion „Sichern & Wiederherstellen"
-  erzeugt eine vollständige Kopie in einem strukturierten, gängigen und maschinenlesbaren
-  Format im Sinne des Art. 20 Abs. 1 DSGVO.
-* *Berichtigung:* Jeder Eintrag ist jederzeit änderbar.
-* *Löschung:* Einzelne Einträge werden in der Anwendung gelöscht; die vollständige
-  Entfernung erfolgt durch Deinstallation oder über *Apps ▸ Aufgabenmanager ▸ Speicher*
-  in den Systemeinstellungen.
+Google verarbeitet bei Nutzung von Play und Kauf der App unter anderem Konto-, Kauf-, Geräte- und Diagnosedaten nach seinen eigenen Bedingungen. Für Nutzer im Europäischen Wirtschaftsraum nennt Google grundsätzlich Google Ireland Limited als Datenschutzverantwortlichen. Einzelheiten und Ansprechpartner stehen in der [Google-Datenschutzerklärung](https://policies.google.com/privacy).
 
-**Beschwerderecht nach Art. 77 DSGVO.** Unbeschadet anderweitiger Rechtsbehelfe besteht
-das Recht auf Beschwerde bei einer Aufsichtsbehörde. Zuständig für den Verantwortlichen
-ist:
+In der Play Console können dem Entwickler zusammengefasste Statistiken, technische Fehlerberichte mit Geräte-/Versionsangaben sowie Rezensionen mit öffentlichem Namen, Bewertung und Text zugänglich sein. Technische Berichte werden hier nicht pauschal als anonym eingestuft. Die App enthält keinen eigenen automatischen Fehler-Upload. Bei Kauf- oder Erstattungsanfragen können außerdem Bestellkennungen und die von dir bereitgestellten Nachweise verarbeitet werden; vollständige Zahlungsdaten werden in der App nicht abgefragt.
 
-```
-Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit
-Ludwig-Erhard-Straße 22, 20459 Hamburg
-https://datenschutz-hamburg.de
-```
+IT.nativ verwendet zugängliche Rückmeldungen zur Fehlerbehebung, Qualitätssicherung und Beantwortung: soweit personenbezogen auf Grundlage von Art. 6 Abs. 1 Buchstabe f DSGVO (berechtigtes Interesse an sicherer Funktion und Bearbeitung von Feedback), bei eigenen vertraglichen Pflichten auf Grundlage von Buchstabe b und bei gesetzlichen Pflichten von Buchstabe c. Öffentliche Antworten sind für andere Play-Nutzer sichtbar. Bitte veröffentliche keine vertraulichen oder medizinischen Angaben in Rezensionen. Deren Öffentlichkeit bedeutet nicht, dass sensible Angaben beliebig weiterverwendet werden dürfen.
 
-Die Beschwerde kann auch bei der Aufsichtsbehörde des gewöhnlichen Aufenthaltsorts oder
-des Orts des mutmaßlichen Verstoßes erhoben werden.
+Die Sichtbarkeit von Rezensionen und Plattformauswertungen wird durch Google gesteuert. Eine Rezension kannst du in Google Play ändern oder löschen. Eigene für die Bearbeitung erforderliche Unterlagen werden nur bis zum Abschluss des Zwecks und erforderlicher gesetzlicher Aufbewahrung oder Rechtsverteidigung aufbewahrt, danach gelöscht. Eine Löschung bei Google löscht nicht automatisch solche getrennten Unterlagen. Fragen zu Daten bei IT.nativ kannst du an den Datenschutzkontakt richten.
 
----
+## 7. E-Mail und Telefon
 
-## 10. Minderjährige
+Wenn du Kontakt aufnimmst, verarbeitet IT.nativ deine Kontaktangaben, den Inhalt und gegebenenfalls mitgesendete Dateien zur Bearbeitung. Sende möglichst keine vollständige Sicherung oder fremde bzw. medizinische Daten, sondern zunächst eine Beschreibung des Problems. Eine Nachricht wird nicht automatisch aus der App versendet.
 
-Die Anwendung richtet sich nicht an Personen unter sechzehn Jahren. Da sie keine Daten an
-den Verantwortlichen übermittelt, findet eine Altersverifikation nicht statt und ist eine
-Einwilligung des Trägers der elterlichen Verantwortung nach Art. 8 DSGVO nicht
-erforderlich.
+Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe b DSGVO für vertragliche oder vorvertragliche Anfragen, sonst Buchstabe f für das berechtigte Interesse an der Beantwortung, bei gesetzlichen Pflichten Buchstabe c. Ohne eine erreichbare Kontaktangabe kann eine Antwort unmöglich sein; eine allgemeine Pflicht zur Kontaktaufnahme besteht nicht.
 
----
+Das aktuelle Postfach ist Gmail; Google sowie beteiligte Telekommunikationsanbieter verarbeiten die Übertragung und Bereitstellung. Daten werden nach abschließender Bearbeitung gelöscht, sobald keine gesetzlichen Aufbewahrungspflichten oder erforderlichen Gründe für Rechtsverteidigung mehr bestehen. Eine feste allgemeine Zwölfmonatsfrist wird nicht behauptet.
 
-## 11. Keine Datensicherheitsvorkehrungen zu Lasten Dritter
+## 8. Besuch der rechtlichen Website
 
-Die Funktion „Sichern & Wiederherstellen" erzeugt eine Datei, die sämtliche Daten **im
-Klartext und unverschlüsselt** enthält. Ablageort und etwaige Weitergabe bestimmt allein
-die betroffene Person. Es wird ausdrücklich darauf hingewiesen, dass die Ablage in einem
-synchronisierten Verzeichnis (etwa eines Cloud-Anbieters) dazu führt, dass die Daten das
-Endgerät verlassen und dem jeweiligen Anbieter zugänglich werden.
+Die rechtliche Website wird über GitHub Pages bereitgestellt. Beim Abruf erhält der Hostinganbieter technisch notwendige Verbindungsdaten, insbesondere IP-Adresse und angefragte Seite. GitHub beschreibt ausdrücklich die Speicherung von Besucher-IP-Adressen zu Sicherheitszwecken, auch ohne GitHub-Anmeldung. Informationen bietet die [GitHub-Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
----
+IT.nativ stellt die Seiten zur Information und Erfüllung von Informationspflichten bereit. Rechtsgrundlagen sind Art. 6 Abs. 1 Buchstabe c DSGVO für gesetzlich erforderliche Informationen und Buchstabe f für das berechtigte Interesse an einer sicheren und erreichbaren Website. Empfänger sind GitHub und dessen für die Bereitstellung eingesetzte Dienstleister. Die Speicherdauer der Hostingprotokolle richtet sich nach den von GitHub erläuterten Zwecken und Erfordernissen; IT.nativ legt dafür keine unbelegte feste Tagesfrist fest.
 
-## 12. Änderungen dieser Erklärung
+Die hier bereitgestellte Website enthält keine eigenen Analyse- oder Tracking-Skripte, keine eingebetteten Fremdschriften und keine eingebetteten Drittanbieter-Inhalte. Sie setzt selbst keine Cookies und greift nicht auf deinen Gerätespeicher zu. Beim Anklicken externer Links gelten zusätzlich die Bedingungen des Zielanbieters. Die Bereitstellung durch den Host bleibt ein Datenvorgang, auch ohne solche Einbindungen.
 
-Diese Erklärung wird angepasst, sobald Änderungen an der Anwendung oder an der Rechtslage
-dies erfordern; die jeweils geltende Fassung ist durch das eingangs genannte Datum
-gekennzeichnet.
+## 9. Verarbeitung außerhalb des EWR
 
----
+Bei Google/Gmail und GitHub kann Verarbeitung außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA, stattfinden. Informationen zu Empfängern, Standorten und den jeweils verwendeten Garantien nach Kapitel V DSGVO, etwa einem anwendbaren Angemessenheitsbeschluss oder Standarddatenschutzklauseln, enthalten die oben verlinkten Anbieterhinweise. Dort sind auch Kontaktmöglichkeiten für weitere Informationen und Garantien genannt. Diese Hinweise sind keine pauschale Garantie, dass jeder Empfänger zertifiziert ist. Die App selbst übermittelt Aufgaben nicht an diese Anbieter; Ausnahmen durch Systembackups, selbst gewählte Speicherorte oder mitgesendete Supportdateien sind oben beschrieben.
 
+## 10. Deine Rechte
+
+Soweit IT.nativ personenbezogene Daten von dir verarbeitet, kannst du unter den gesetzlichen Voraussetzungen Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit verlangen (Art. 15–20 DSGVO). Erteilte Einwilligungen kannst du mit Wirkung für die Zukunft widerrufen; die vorherige Verarbeitung bleibt rechtmäßig. Die App verlangt für die normale lokale Nutzung keine Datenschutz-Einwilligung gegenüber IT.nativ.
+
+Widerspruch: Gegen Verarbeitungen auf Grundlage berechtigter Interessen nach Art. 6 Abs. 1 Buchstabe f DSGVO kannst du aus Gründen deiner besonderen Situation jederzeit nach Art. 21 DSGVO widersprechen. IT.nativ beendet sie dann, sofern keine zwingenden überwiegenden schutzwürdigen Gründe oder Gründe zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen bestehen. Nutze dafür die oben genannte Kontaktadresse.
+
+Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, etwa bei der Behörde deines Aufenthaltsorts oder beim [Landesbeauftragten für den Datenschutz Niedersachsen](https://www.lfd.niedersachsen.de). Für rein lokale Inhalte hat IT.nativ keinen Fernzugriff: Bearbeitung, Export und Löschung kannst du in der App vornehmen. Für Kopien bei Android-Sicherungs-, Cloud- oder anderen Anbietern nutze deren Einstellungen und Kontaktwege zusätzlich.
+
+## 11. Änderungen
+
+Bei Änderungen der Funktionen oder Datenwege wird diese Erklärung angepasst. Die Offline-Fassung gehört zum jeweiligen App-Update; die Website trägt ihr eigenes Standdatum. Eine Altersfreigabe im Store ist keine datenschutzrechtliche Einwilligung und keine Zusage medizinischer Eignung.

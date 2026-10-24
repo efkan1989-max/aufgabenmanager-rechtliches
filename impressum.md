@@ -1,66 +1,35 @@
----
-layout: default
-title: Impressum
----
+# Impressum – Aufgabenmanager
 
-# Impressum
+Stand: 24. Oktober 2026
 
+## Anbieter nach § 5 DDG
 
-Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG):
-
-```
-Efkan Balikci
-Droopweg 11
-20537 Hamburg
-Deutschland
-```
-
-**Kontakt**
-
-```
+IT.nativ
+Inh. / Owner: Efkan Balikci
+Marienstraße 12
+27283 Verden
+Deutschland / Germany
 E-Mail: efkan.balikci89@gmail.com
-```
+Telefon / Phone: 015679695729
 
-**Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV**
+Einzelunternehmen. Dieses Impressum gilt für die Android-App „Aufgabenmanager: Offline“ und die zugehörige rechtliche Website.
 
-```
-Efkan Balikci, Anschrift wie oben
-```
+## Kauf, Unterstützung und Aktualisierungen
 
-**Umsatzsteuer-Identifikationsnummer**
+Die App ist einmalig kostenpflichtig. Es gibt kein Abonnement und keine In-App-Käufe. Den für deinen Kauf geltenden Preis und die Kaufbedingungen siehst du vor dem Abschluss bei Google Play. Die im Kaufdialog und auf dem Kaufbeleg genannten Vertragsparteien und Bedingungen sind maßgeblich; der App-Anbieter ist oben genannt.
 
-Nicht vorhanden — es handelt sich um eine kostenlose Anwendung ohne wirtschaftliche
-Tätigkeit.
+Fragen zur App und Fehlermeldungen kannst du an die oben genannte E-Mail-Adresse richten. Für kostenpflichtige Play-Produkte sieht der Google-Entwicklervertrag Antworten auf Supportanfragen innerhalb von drei Geschäftstagen und bei von Google als dringend bezeichneten Anliegen innerhalb von 24 Stunden vor. Das ist keine Zusage einer Fehlerbehebung innerhalb dieser Fristen. Kauf- und Erstattungsfunktionen findest du zusätzlich bei Google Play. Gesetzliche Ansprüche werden dadurch nicht eingeschränkt.
 
----
+Die gesetzlichen Rechte bei Mängeln und die anwendbaren Pflichten für digitale Produkte einschließlich erforderlicher Funktions- und Sicherheitsaktualisierungen (§§ 327 ff., insbesondere § 327f BGB) bleiben bestehen. Ein einmaliger Kauf ist keine Zusage unbegrenzter neuer Funktionen oder einer Unterstützung jedes künftigen Android-Geräts. Eine feste freiwillige Supportlaufzeit wird derzeit nicht zugesagt; das verkürzt keine gesetzlichen Pflichten.
 
-## Streitschlichtung
+## Zweck der App
 
-Zur Teilnahme an einem Streitbeilegungsverfahren vor einer
-Verbraucherschlichtungsstelle bin ich weder verpflichtet noch bereit. Eine
-Verpflichtung nach § 36 VSBG besteht nicht, da über diese App keine
-entgeltlichen Verträge geschlossen werden.
+Aufgabenmanager unterstützt bei der Organisation von Aufgaben, Terminen und Routinen. Die berechnete Reihenfolge beruht auf deinen Eingaben und ist ein Planungsvorschlag. Erinnerungen hängen von Berechtigungen und dem Android-System ab; eine garantierte Zustellung zu einem bestimmten Zeitpunkt wird nicht zugesagt. Die App ist kein Ersatz für medizinische Diagnostik oder Behandlung.
 
-## Haftung für Inhalte
+## Verbraucherstreitbeilegung
 
-Diese App wird als kostenloses Angebot ohne Gewährleistung bereitgestellt. Die
-Inhalte wurden mit Sorgfalt erstellt; für die Richtigkeit, Vollständigkeit und
-Aktualität wird jedoch keine Haftung übernommen. Die App trifft keine Entscheidungen
-für dich — die von ihr errechnete Reihenfolge ist ein Vorschlag.
+Ich bin nicht bereit, freiwillig an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. Gesetzliche Verpflichtungen bleiben unberührt.
 
-## Urheberrecht und verwendete Software
+## Verwendete Software
 
-Die App verwendet quelloffene Bibliotheken, im Wesentlichen:
-
-* **Jetpack Compose**, **Room**, **AndroidX** und weitere Bibliotheken der
-  Android Open Source Project / Google LLC — Apache License 2.0
-* **Kotlin** und zugehörige Bibliotheken, JetBrains s.r.o. — Apache License 2.0
-* **Material Symbols / Material Icons**, Google LLC — Apache License 2.0
-
-Der vollständige Lizenztext der Apache License 2.0 liegt der App bei und ist
-abrufbar unter <https://www.apache.org/licenses/LICENSE-2.0>.
-
-Die Serifenschrift des Papier-Layouts ist die Systemschrift des jeweiligen Geräts;
-es wird keine Schriftdatei mitgeliefert. Die verwendeten Emoji stammen aus der
-Schriftart des Betriebssystems.
-
+Die App verwendet Bibliotheken unter Apache License 2.0 und BSD 3-Clause. Die vollständige Liste mit Versionen, Urheberrechts- und Lizenzhinweisen ist offline unter Einstellungen → Rechtliches → Bibliotheken und Lizenztexte verfügbar. Die Systemschrift und die Emoji-Darstellung stammen vom jeweiligen Betriebssystem.

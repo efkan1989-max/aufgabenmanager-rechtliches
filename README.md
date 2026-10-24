@@ -1,6 +1,7 @@
 # Rechtliche Angaben zum Aufgabenmanager
 
-Dieses Repository enthält nur zwei Seiten: die Datenschutzerklärung und das Impressum
-zur Android-App „Aufgabenmanager: Offline". Der Quellcode der App liegt woanders.
+Öffentliche Rechtstexte zur Android-App „Aufgabenmanager: Offline“, Anbieter IT.nativ / Efkan Balikci. Stand: 24. Oktober 2026.
 
-Veröffentlicht über GitHub Pages.
+[Website](https://efkan1989-max.github.io/aufgabenmanager-rechtliches/) · [Datenschutz](https://efkan1989-max.github.io/aufgabenmanager-rechtliches/datenschutz.html) · [Impressum](https://efkan1989-max.github.io/aufgabenmanager-rechtliches/impressum.html) · [English](https://efkan1989-max.github.io/aufgabenmanager-rechtliches/index-en.html)
+
+Die HTML-Seiten werden unverändert als statische Dateien veröffentlicht (.nojekyll), ohne zusätzliche Webschriften, Skripte oder Tracking. GitHub Pages verarbeitet dennoch Verbindungsdaten; siehe Datenschutzerklärung. Die Markdown-Dateien enthalten dieselben aktuellen Rechtstexte. App-Quellcode und interne Arbeitsnotizen gehören nicht in dieses Repository.
