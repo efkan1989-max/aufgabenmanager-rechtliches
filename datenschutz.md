@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Aufgabenmanager
 
-Stand: 24. Oktober 2026
+Stand: 3. November 2026
 
 ## Kurz erklärt
 
@@ -17,10 +17,10 @@ Inh. / Owner: Efkan Balikci
 Marienstraße 12
 27283 Verden
 Deutschland / Germany
-E-Mail: efkan.balikci89@gmail.com
+E-Mail: info@itnativ.de
 Telefon / Phone: 015679695729
 
-Die folgenden Hinweise betreffen die aktuelle App ohne eigenen Serverdienst. Ein künftiger Server oder eine neue Kontaktadresse ist noch nicht Bestandteil dieses Angebots.
+Die folgenden Hinweise betreffen die aktuelle App ohne eigenen Serverdienst. Ein künftiger Server ist noch nicht Bestandteil dieses Angebots.
 
 ## 2. Lokale App-Daten und berufliche Nutzung
 
@@ -36,7 +36,7 @@ Die Sortierung erfolgt auf dem Gerät anhand deiner Angaben. Sie ist ein veränd
 
 Die App erlaubt Android-Systembackups und Geräteübertragungen. Abhängig von Android-Version, Gerätehersteller und deinen Systemeinstellungen kann das Betriebssystem App-Daten in einem Sicherungsdienst, etwa bei Google, speichern oder auf ein anderes Gerät übertragen. Dafür benötigt die App selbst keine INTERNET-Berechtigung. Diese Sicherung ist unabhängig von der automatischen Dateisicherung in den App-Einstellungen.
 
-Die aktuellen App-Regeln schließen Datenbanken und SharedPreferences ein. Einstellungen, die als DataStore-Dateien gespeichert sind, sind darüber nicht ausdrücklich eingeschlossen. Eine vollständige Wiederherstellung sämtlicher Einstellungen durch Android wird deshalb nicht zugesagt. Die Dateisicherung in der App ist ein eigener Weg.
+Die überarbeitete Fassung schließt die Aufgabendatenbank und die DataStore-Datei mit den App-Einstellungen ein. Laufende Timer, Bibliotheksdatenbanken und gerätegebundene Widget-Zuordnungen sind nicht eingeschlossen. Nach der Wiederherstellung werden alte Zustellstände und gespeicherte Ordnerrechte nicht als gültig übernommen: Wähle den Sicherungsordner neu und prüfe die Android-Berechtigungen. Die Sprachwahl wird auf älteren Geräten über die AppCompat-Datei, ab Android 13 zusätzlich durch Android verwaltet. Ältere Sicherungen aus bisherigen App-Fassungen können die Einstellungsdatei nicht enthalten; fehlende Angaben lassen sich daraus nicht nachträglich rekonstruieren. Die Dateisicherung in der App ist ein eigener Weg.
 
 IT.nativ erhält keinen Zugriff auf die Android-Sicherung. Umfang, Zeitpunkt, Verschlüsselung, Aufbewahrung und Löschung hängen vom System und Sicherungsanbieter ab. Prüfe sie in den Android-Einstellungen unter Sicherung und beim jeweiligen Anbieter. Auch eine Installation außerhalb von Google Play schließt diese Datenwege nicht aus.
 
@@ -72,7 +72,7 @@ Wenn du Kontakt aufnimmst, verarbeitet IT.nativ deine Kontaktangaben, den Inhalt
 
 Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe b DSGVO für vertragliche oder vorvertragliche Anfragen, sonst Buchstabe f für das berechtigte Interesse an der Beantwortung, bei gesetzlichen Pflichten Buchstabe c. Ohne eine erreichbare Kontaktangabe kann eine Antwort unmöglich sein; eine allgemeine Pflicht zur Kontaktaufnahme besteht nicht.
 
-Das aktuelle Postfach ist Gmail; Google sowie beteiligte Telekommunikationsanbieter verarbeiten die Übertragung und Bereitstellung. Daten werden nach abschließender Bearbeitung gelöscht, sobald keine gesetzlichen Aufbewahrungspflichten oder erforderlichen Gründe für Rechtsverteidigung mehr bestehen. Eine feste allgemeine Zwölfmonatsfrist wird nicht behauptet.
+Nachrichten an die Adresse unter einer eigenen Domain leitet Cloudflare, Inc. (USA) als E-Mail-Weiterleitung an das Postfach weiter. Cloudflare gibt an, dabei keine Nachrichteninhalte zu speichern; Absenderadresse, Zeitpunkt und Zustellstatus erscheinen jedoch in einem Aktivitätsprotokoll, das IT.nativ einsehen kann. Das aktuelle Postfach ist Gmail; Google sowie beteiligte Telekommunikationsanbieter verarbeiten die Übertragung und Bereitstellung. Informationen bietet die [Cloudflare-Datenschutzerklärung](https://www.cloudflare.com/privacypolicy/). Daten werden nach abschließender Bearbeitung gelöscht, sobald keine gesetzlichen Aufbewahrungspflichten oder erforderlichen Gründe für Rechtsverteidigung mehr bestehen. Eine feste allgemeine Zwölfmonatsfrist wird nicht behauptet.
 
 ## 8. Besuch der rechtlichen Website
 
@@ -84,7 +84,7 @@ Die hier bereitgestellte Website enthält keine eigenen Analyse- oder Tracking-S
 
 ## 9. Verarbeitung außerhalb des EWR
 
-Bei Google/Gmail und GitHub kann Verarbeitung außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA, stattfinden. Informationen zu Empfängern, Standorten und den jeweils verwendeten Garantien nach Kapitel V DSGVO, etwa einem anwendbaren Angemessenheitsbeschluss oder Standarddatenschutzklauseln, enthalten die oben verlinkten Anbieterhinweise. Dort sind auch Kontaktmöglichkeiten für weitere Informationen und Garantien genannt. Diese Hinweise sind keine pauschale Garantie, dass jeder Empfänger zertifiziert ist. Die App selbst übermittelt Aufgaben nicht an diese Anbieter; Ausnahmen durch Systembackups, selbst gewählte Speicherorte oder mitgesendete Supportdateien sind oben beschrieben.
+Bei Google/Gmail, Cloudflare und GitHub kann Verarbeitung außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA, stattfinden. Informationen zu Empfängern, Standorten und den jeweils verwendeten Garantien nach Kapitel V DSGVO, etwa einem anwendbaren Angemessenheitsbeschluss oder Standarddatenschutzklauseln, enthalten die oben verlinkten Anbieterhinweise. Dort sind auch Kontaktmöglichkeiten für weitere Informationen und Garantien genannt. Diese Hinweise sind keine pauschale Garantie, dass jeder Empfänger zertifiziert ist. Die App selbst übermittelt Aufgaben nicht an diese Anbieter; Ausnahmen durch Systembackups, selbst gewählte Speicherorte oder mitgesendete Supportdateien sind oben beschrieben.
 
 ## 10. Deine Rechte
 

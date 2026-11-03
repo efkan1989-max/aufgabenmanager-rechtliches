@@ -1,6 +1,6 @@
 # Privacy policy – Aufgabenmanager
 
-Updated: 24 October 2026
+Updated: 3 November 2026
 
 ## At a glance
 
@@ -17,10 +17,10 @@ Inh. / Owner: Efkan Balikci
 Marienstraße 12
 27283 Verden
 Deutschland / Germany
-E-Mail: efkan.balikci89@gmail.com
+E-Mail: info@itnativ.de
 Telefon / Phone: 015679695729
 
-These notices describe the current app without a provider-operated server service. A future server or new contact address is not yet part of this offering.
+These notices describe the current app without a provider-operated server service. A future server is not yet part of this offering.
 
 ## 2. Local app data and professional use
 
@@ -36,7 +36,7 @@ Sorting happens locally using your inputs. It is an adjustable suggestion, not a
 
 The app permits Android system backup and device transfer. Depending on Android version, manufacturer and system settings, the operating system may store app data with a backup provider such as Google or transfer it to another device. This does not require the app to hold INTERNET permission. System backup is separate from automatic file backups in app settings.
 
-Current rules include databases and SharedPreferences. Settings stored as DataStore files are not explicitly included. Complete restoration of every setting through Android is therefore not promised. In-app file backup is a separate option.
+The revised version includes the task database and the DataStore app settings file. Running timers, library databases and device-specific widget mappings are excluded. Old notification delivery state and stored folder permissions are not treated as valid after restoring: select the backup folder again and check Android permissions. Language preferences use the AppCompat file on older devices; Android also manages them from Android 13 onwards. Older backups from previous app versions may lack the settings file; missing information cannot be reconstructed retroactively. In-app file backup is a separate option.
 
 IT.nativ cannot access Android backups. Scope, timing, encryption, retention and deletion depend on the system and backup provider. Check Android backup settings and the provider's information. Installing outside Google Play does not rule out these transfers.
 
@@ -72,7 +72,7 @@ When you contact IT.nativ, contact details, message contents and any attachments
 
 The basis is Article 6(1)(b) GDPR for contractual or pre-contractual enquiries, otherwise Article 6(1)(f) for the legitimate interest in replying, and Article 6(1)(c) for legal obligations. Without a reachable contact address a reply may be impossible. There is no general obligation to contact us.
 
-The current mailbox is Gmail; Google and involved telecommunications providers handle delivery and availability. Data is deleted after the enquiry is resolved once statutory retention and necessary legal defence grounds cease. No universal twelve-month retention limit is asserted.
+Messages to the address on the provider's own domain are forwarded to the mailbox by Cloudflare, Inc. (USA) as an email forwarding service. Cloudflare states that it does not store message contents; sender address, time and delivery status do appear in an activity log visible to IT.nativ. The current mailbox is Gmail; Google and involved telecommunications providers handle delivery and availability. See the [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/). Data is deleted after the enquiry is resolved once statutory retention and necessary legal defence grounds cease. No universal twelve-month retention limit is asserted.
 
 ## 8. Legal website visits
 
@@ -84,7 +84,7 @@ The website provided here contains no own analytics or tracking scripts, embedde
 
 ## 9. Processing outside the EEA
 
-Google/Gmail and GitHub may process data outside the EEA, particularly in the USA. Their linked policies explain recipients, locations and applicable Chapter V GDPR safeguards, such as applicable adequacy decisions or standard contractual clauses, and contacts for further information and safeguards. This is not a blanket assurance that every recipient is certified. The app itself does not send tasks to these providers; system backups, selected storage and support attachments are described above.
+Google/Gmail, Cloudflare and GitHub may process data outside the EEA, particularly in the USA. Their linked policies explain recipients, locations and applicable Chapter V GDPR safeguards, such as applicable adequacy decisions or standard contractual clauses, and contacts for further information and safeguards. This is not a blanket assurance that every recipient is certified. The app itself does not send tasks to these providers; system backups, selected storage and support attachments are described above.
 
 ## 10. Your rights
 

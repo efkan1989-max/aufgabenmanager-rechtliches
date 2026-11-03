@@ -1,6 +1,6 @@
 # Impressum – Aufgabenmanager
 
-Stand: 24. Oktober 2026
+Stand: 3. November 2026
 
 ## Anbieter nach § 5 DDG
 
@@ -9,7 +9,7 @@ Inh. / Owner: Efkan Balikci
 Marienstraße 12
 27283 Verden
 Deutschland / Germany
-E-Mail: efkan.balikci89@gmail.com
+E-Mail: info@itnativ.de
 Telefon / Phone: 015679695729
 
 Einzelunternehmen. Dieses Impressum gilt für die Android-App „Aufgabenmanager: Offline“ und die zugehörige rechtliche Website.

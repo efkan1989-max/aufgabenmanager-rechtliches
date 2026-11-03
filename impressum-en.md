@@ -1,6 +1,6 @@
 # Legal notice – Aufgabenmanager
 
-Updated: 24 October 2026
+Updated: 3 November 2026
 
 ## Provider under section 5 DDG
 
@@ -9,7 +9,7 @@ Inh. / Owner: Efkan Balikci
 Marienstraße 12
 27283 Verden
 Deutschland / Germany
-E-Mail: efkan.balikci89@gmail.com
+E-Mail: info@itnativ.de
 Telefon / Phone: 015679695729
 
 Sole trader. This notice applies to the Android app “Aufgabenmanager: Offline” and its legal information website.
