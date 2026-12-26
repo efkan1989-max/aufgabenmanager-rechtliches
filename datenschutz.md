@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Aufgabenmanager
 
-Stand: 3. November 2026
+Stand: 26. Dezember 2026
 
 ## Kurz erklärt
 
@@ -45,6 +45,8 @@ IT.nativ erhält keinen Zugriff auf die Android-Sicherung. Umfang, Zeitpunkt, Ve
 Unter Sichern & Wiederherstellen kannst du eine JSON-Datei erstellen und wieder einspielen. Auch eine automatische Dateisicherung in einem gewählten Ordner ist möglich; die App prüft den eingestellten Takt beim Öffnen und sichert dafür nicht unabhängig im Hintergrund. Diese Dateien sind lesbar und nicht durch die App verschlüsselt. Freitexte können auch vertrauliche Angaben oder von dir eingetragene Zugangsdaten enthalten. Wähle einen geschützten Speicherort und gib Dateien nur bewusst weiter.
 
 Ein über den Android-Dateidialog gewählter Cloud- oder Dokumentenanbieter kann Dateien übertragen und verarbeiten. Dessen Bedingungen gelten zusätzlich. Die App benötigt hierfür keine eigene Netzwerkberechtigung. Die lokale automatische Sicherungseinstellung steuert nicht das Android-Systembackup.
+
+Teilst du deine Liste als Text, übergibt Android sie an die App, die du auswählst; für sie gelten deren Bedingungen. Text, den du aus einer anderen App an den Aufgabenmanager teilst, speichert die App erst, wenn du auf „Anlegen“ tippst.
 
 Einträge bleiben gespeichert, bis du sie löschst. Das Leeren des App-Speichers oder Deinstallieren entfernt den lokalen App-Bestand. Bereits exportierte Dateien, Kopien auf anderen Geräten und Sicherungen bei einem System- oder Cloud-Anbieter werden dadurch nicht automatisch gelöscht. Entferne sie zusätzlich dort. Eine spätere Android-Wiederherstellung kann alte Inhalte zurückbringen. Lokale Änderungen oder Löschungen werden dem Anbieter nicht gemeldet.
 

@@ -1,6 +1,6 @@
 # Privacy policy – Aufgabenmanager
 
-Updated: 3 November 2026
+Updated: 26 December 2026
 
 ## At a glance
 
@@ -45,6 +45,8 @@ IT.nativ cannot access Android backups. Scope, timing, encryption, retention and
 Back up & restore creates and imports a JSON file. Automatic file backup to a selected folder is also available; the app checks the interval when opened, rather than independently backing up in the background. Files are readable and not encrypted by the app. Free text may include confidential information or credentials you entered. Choose protected storage and share files carefully.
 
 A cloud or document provider selected through Android's file picker may transfer and process files under its own terms. This does not require the app's own network permission. Disabling automatic file backup in the app does not disable Android system backup.
+
+If you share your list as text, Android passes it to the app you choose, and that app's terms apply. Text you share from another app is stored only when you tap “Add”.
 
 Entries remain until you delete them. Clearing app storage or uninstalling removes local app data. Exported files, copies on other devices and system or cloud backups are not automatically deleted. Remove those separately. A later Android restore may bring old contents back. Local edits and deletions are not reported to the provider.
 
