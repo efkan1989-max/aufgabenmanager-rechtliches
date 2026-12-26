@@ -6,11 +6,11 @@ Updated: 26 December 2026
 
 Aufgabenmanager: Offline stores your inputs locally and works without an account or internet connection. The app has no INTERNET permission, advertising, or embedded tracking or analytics SDKs. IT.nativ does not automatically receive your tasks.
 
-Data can nevertheless leave the device through Android backup and device transfer, backup locations you select, visiting the website, or contacting the provider. Google Play processes data for distribution, purchases, reviews and technical reports. These processes are explained separately below.
+Data can nevertheless leave the device through Android backup and device transfer, backup locations you select, visiting the website, sending the feedback form, or contacting the provider. Google Play processes data for distribution, purchases, reviews and technical reports. These processes are explained separately below.
 
 ## 1. Provider and privacy contact
 
-Responsible for this website and its own handling of support requests and accessible Play feedback:
+Responsible for this website and its own handling of support requests, feedback sent through the form and accessible Play feedback:
 
 IT.nativ
 Inh. / Owner: Efkan Balikci
@@ -24,7 +24,7 @@ These notices describe the current app without a provider-operated server servic
 
 ## 2. Local app data and professional use
 
-The app processes tasks, appointments, reminders, notes, steps, templates, containers, calendar blocks, timer and progress data, and settings. Free text may contain personal, professional or sensitive information. Data is stored in a local database and settings files within private app storage. Android protects this storage through its app sandbox. The app provides no additional database encryption of its own; the device lock, system encryption and device condition affect protection.
+The app processes tasks, appointments, reminders, notes, steps, templates, containers, calendar blocks, the board status with waiting reason and follow-up day, timer and progress data, and settings. Free text may contain personal, professional or sensitive information. Data is stored in a local database and settings files within private app storage. Android protects this storage through its app sandbox. The app provides no additional database encryption of its own; the device lock, system encryption and device condition affect protection.
 
 The app does not send these contents to IT.nativ. There is no provider-operated server, registration or automatic synchronisation with the provider. Widgets and notifications can display contents outside the app, including on home or lock screens. Check your device display and lock-screen settings.
 
@@ -56,7 +56,7 @@ POST_NOTIFICATIONS supports notifications, VIBRATE haptic signals, SCHEDULE_EXAC
 
 Widget/background libraries include WAKE_LOCK, ACCESS_NETWORK_STATE and FOREGROUND_SERVICE for background work and system integration. The app still has no INTERNET permission. Neither INTERNET nor RECORD_AUDIO is requested; built-in voice input is unavailable. Your keyboard and any dictation it offers are separate programs with their own privacy practices.
 
-Opening website links or an email app launches an external program. Your use of that program may establish connections. The app's missing INTERNET permission does not prevent such system or external programs from connecting.
+Opening website links – including in a browser window above the app – or an email app launches an external program. Your use of that program may establish connections. The app's missing INTERNET permission does not prevent such system or external programs from connecting.
 
 ## 6. Google Play, purchases and reviews
 
@@ -68,9 +68,11 @@ IT.nativ uses accessible feedback to fix faults, improve quality and reply. Wher
 
 Google controls availability of platform reviews and reports. You can edit or delete reviews in Play. Separately required case records are retained only until the purpose is complete and necessary statutory retention or legal defence grounds cease, then deleted. Deleting at Google does not automatically erase separate records. Contact IT.nativ regarding data it handles.
 
-## 7. Email and telephone
+## 7. Email, telephone and feedback form
 
 When you contact IT.nativ, contact details, message contents and any attachments are processed to handle your enquiry. Initially send a problem description rather than a complete backup or other people's or medical information. The app does not send messages automatically.
+
+Under Settings → Feedback, the app opens the feedback form at itnativ.de/appfeedback in a browser window. Your choice and text are already filled in; the app passes them in the part of the address after “#”, which the browser does not send to the server. The app requests a private window for this: Chrome 136 and later does not keep it in the history after it is closed. Older or other browsers may store the address including the text in your device's history and, if you have enabled sync there, transfer it to your browser account. Only when you tap “Send” in the form does your browser transmit your choice, your text, the app version and the language to a program run by Cloudflare, Inc. (USA). It forwards the content as an email to IT.nativ's mailbox at Google, stores nothing itself and keeps no logs. Name and email address are not requested; Cloudflare does, however, technically process your IP address when the page is called. To protect against automated messages, the form uses a short waiting time and invisible fields, no cookies. The legal basis is Art. 6(1)(f) GDPR; the legitimate interest is fixing errors and developing the app further. The email is deleted after it has been handled, at the latest after twelve months. A reply through the form is not possible. Details are in the [privacy policy of itnativ.de](https://itnativ.de/datenschutz) (German).
 
 The basis is Article 6(1)(b) GDPR for contractual or pre-contractual enquiries, otherwise Article 6(1)(f) for the legitimate interest in replying, and Article 6(1)(c) for legal obligations. Without a reachable contact address a reply may be impossible. There is no general obligation to contact us.
 

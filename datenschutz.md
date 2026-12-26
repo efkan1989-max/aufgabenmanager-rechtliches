@@ -4,13 +4,13 @@ Stand: 26. Dezember 2026
 
 ## Kurz erklärt
 
-Aufgabenmanager: Offline speichert deine Eingaben lokal und funktioniert ohne Konto und Internetverbindung. Die App hat keine INTERNET-Berechtigung, keine Werbung und keine eingebauten Tracking- oder Analyse-SDKs. IT.nativ erhält deine Aufgaben nicht automatisch.
+„Aufgabenmanager: Offline“ speichert deine Eingaben lokal und funktioniert ohne Konto und Internetverbindung. Die App hat keine INTERNET-Berechtigung, keine Werbung und keine eingebauten Tracking- oder Analyse-SDKs. IT.nativ erhält deine Aufgaben nicht automatisch.
 
-Trotzdem können Daten das Gerät verlassen: durch Android-Sicherung und Geräteübertragung, durch selbst gewählte Sicherungsziele, beim Besuch der Website oder beim Kontakt mit dem Anbieter. Google Play verarbeitet Daten für Vertrieb, Kauf, Rezensionen und technische Auswertungen. Diese Vorgänge sind unten getrennt beschrieben.
+Trotzdem können Daten das Gerät verlassen: durch Android-Sicherung und Geräteübertragung, durch selbst gewählte Sicherungsziele, beim Besuch der Website, beim Absenden des Rückmeldeformulars oder beim Kontakt mit dem Anbieter. Google Play verarbeitet Daten für Vertrieb, Kauf, Rezensionen und technische Auswertungen. Diese Vorgänge sind unten getrennt beschrieben.
 
 ## 1. Anbieter und Datenschutzkontakt
 
-Für diese Website sowie die eigene Bearbeitung von Supportanfragen und zugänglichen Play-Rückmeldungen verantwortlich:
+Für diese Website sowie die eigene Bearbeitung von Supportanfragen, Rückmeldungen über das Formular und zugänglichen Play-Rückmeldungen verantwortlich:
 
 IT.nativ
 Inh. / Owner: Efkan Balikci
@@ -24,7 +24,7 @@ Die folgenden Hinweise betreffen die aktuelle App ohne eigenen Serverdienst. Ein
 
 ## 2. Lokale App-Daten und berufliche Nutzung
 
-Die App verarbeitet Aufgaben, Termine, Erinnerungen, Notizen, Teilschritte, Vorlagen, Container, Kalenderblöcke, Timer- und Fortschrittsdaten sowie Einstellungen. Freitexte können persönliche, berufliche oder sensible Angaben enthalten. Diese Daten liegen in der lokalen Datenbank und in Einstellungsdateien im privaten App-Verzeichnis. Android schützt dieses Verzeichnis durch die App-Sandbox. Die App bietet keine zusätzliche eigene Verschlüsselung der Datenbank an; Gerätesperre, Systemverschlüsselung und der Zustand des Geräts bestimmen den weiteren Schutz.
+Die App verarbeitet Aufgaben, Termine, Erinnerungen, Notizen, Teilschritte, Vorlagen, Container, Kalenderblöcke, den Stand auf dem Board mit Wartegrund und Nachfass-Tag, Timer- und Fortschrittsdaten sowie Einstellungen. Freitexte können persönliche, berufliche oder sensible Angaben enthalten. Diese Daten liegen in der lokalen Datenbank und in Einstellungsdateien im privaten App-Verzeichnis. Android schützt dieses Verzeichnis durch die App-Sandbox. Die App bietet keine zusätzliche eigene Verschlüsselung der Datenbank an; Gerätesperre, Systemverschlüsselung und der Zustand des Geräts bestimmen den weiteren Schutz.
 
 Die App sendet diese Inhalte nicht an IT.nativ. Ein vom Anbieter betriebener Server, eine Registrierung oder eine automatische Synchronisierung mit dem Anbieter existiert nicht. Inhalte können durch Widgets und Benachrichtigungen auch außerhalb der geöffneten App sichtbar werden, beispielsweise auf dem Start- oder Sperrbildschirm. Prüfe die Anzeige- und Sperrbildschirmeinstellungen deines Geräts.
 
@@ -56,7 +56,7 @@ POST_NOTIFICATIONS dient Benachrichtigungen, VIBRATE den haptischen Signalen, SC
 
 Die Widget-/Hintergrundbibliotheken bringen WAKE_LOCK, ACCESS_NETWORK_STATE und FOREGROUND_SERVICE mit. Sie dienen Hintergrundarbeit und Systemintegration. Die App besitzt trotzdem keine INTERNET-Berechtigung. INTERNET und RECORD_AUDIO werden nicht angefordert; die eingebaute Spracheingabe ist nicht verfügbar. Eine von dir verwendete Tastatur oder deren Diktierfunktion ist ein separates Programm mit eigenen Datenschutzbedingungen.
 
-Das Öffnen eines Website-Links oder eines E-Mail-Programms startet ein externes Programm. Erst durch deine Nutzung dieses Programms können entsprechende Verbindungen entstehen. Die fehlende INTERNET-Berechtigung der App verhindert diese System- und Fremdprogramme nicht.
+Das Öffnen eines Website-Links – auch in einem Browserfenster über der App – oder eines E-Mail-Programms startet ein externes Programm. Erst durch deine Nutzung dieses Programms können entsprechende Verbindungen entstehen. Die fehlende INTERNET-Berechtigung der App verhindert diese System- und Fremdprogramme nicht.
 
 ## 6. Google Play, Käufe und Rezensionen
 
@@ -68,9 +68,11 @@ IT.nativ verwendet zugängliche Rückmeldungen zur Fehlerbehebung, Qualitätssic
 
 Die Sichtbarkeit von Rezensionen und Plattformauswertungen wird durch Google gesteuert. Eine Rezension kannst du in Google Play ändern oder löschen. Eigene für die Bearbeitung erforderliche Unterlagen werden nur bis zum Abschluss des Zwecks und erforderlicher gesetzlicher Aufbewahrung oder Rechtsverteidigung aufbewahrt, danach gelöscht. Eine Löschung bei Google löscht nicht automatisch solche getrennten Unterlagen. Fragen zu Daten bei IT.nativ kannst du an den Datenschutzkontakt richten.
 
-## 7. E-Mail und Telefon
+## 7. E-Mail, Telefon und Rückmeldeformular
 
 Wenn du Kontakt aufnimmst, verarbeitet IT.nativ deine Kontaktangaben, den Inhalt und gegebenenfalls mitgesendete Dateien zur Bearbeitung. Sende möglichst keine vollständige Sicherung oder fremde bzw. medizinische Daten, sondern zunächst eine Beschreibung des Problems. Eine Nachricht wird nicht automatisch aus der App versendet.
+
+Unter Einstellungen → Feedback öffnet die App das Rückmeldeformular auf itnativ.de/appfeedback in einem Browserfenster. Deine Auswahl und dein Text stehen schon darin; die App übergibt sie im Teil der Adresse hinter „#“, den der Browser nicht an den Server sendet. Die App fordert dafür ein privates Fenster an: Chrome ab Version 136 legt es nach dem Schließen nicht im Verlauf ab. Ältere oder andere Browser können die Adresse samt Text im Verlauf deines Geräts speichern und, wenn du dort eine Synchronisierung eingeschaltet hast, in dein Browserkonto übertragen. Erst wenn du im Formular auf „Senden“ tippst, überträgt dein Browser deine Auswahl, deinen Text, die App-Version und die Sprache an ein Programm bei Cloudflare, Inc. (USA). Es schickt den Inhalt als E-Mail an das Postfach von IT.nativ bei Google, speichert selbst nichts und schreibt keine Protokolle. Name und E-Mail-Adresse werden nicht abgefragt; Cloudflare verarbeitet beim Aufruf aber technisch deine IP-Adresse. Zum Schutz vor automatisch gesendeten Nachrichten nutzt das Formular eine kurze Wartezeit und unsichtbare Felder, keine Cookies. Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe f DSGVO; das berechtigte Interesse liegt darin, Fehler zu beheben und die App weiterzuentwickeln. Die E-Mail wird nach der Bearbeitung gelöscht, spätestens nach zwölf Monaten. Eine Antwort ist über das Formular nicht möglich. Einzelheiten stehen in der [Datenschutzerklärung von itnativ.de](https://itnativ.de/datenschutz).
 
 Rechtsgrundlage ist Art. 6 Abs. 1 Buchstabe b DSGVO für vertragliche oder vorvertragliche Anfragen, sonst Buchstabe f für das berechtigte Interesse an der Beantwortung, bei gesetzlichen Pflichten Buchstabe c. Ohne eine erreichbare Kontaktangabe kann eine Antwort unmöglich sein; eine allgemeine Pflicht zur Kontaktaufnahme besteht nicht.
 
@@ -94,7 +96,7 @@ Soweit IT.nativ personenbezogene Daten von dir verarbeitet, kannst du unter den 
 
 Widerspruch: Gegen Verarbeitungen auf Grundlage berechtigter Interessen nach Art. 6 Abs. 1 Buchstabe f DSGVO kannst du aus Gründen deiner besonderen Situation jederzeit nach Art. 21 DSGVO widersprechen. IT.nativ beendet sie dann, sofern keine zwingenden überwiegenden schutzwürdigen Gründe oder Gründe zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen bestehen. Nutze dafür die oben genannte Kontaktadresse.
 
-Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, etwa bei der Behörde deines Aufenthaltsorts oder beim [Landesbeauftragten für den Datenschutz Niedersachsen](https://www.lfd.niedersachsen.de). Für rein lokale Inhalte hat IT.nativ keinen Fernzugriff: Bearbeitung, Export und Löschung kannst du in der App vornehmen. Für Kopien bei Android-Sicherungs-, Cloud- oder anderen Anbietern nutze deren Einstellungen und Kontaktwege zusätzlich.
+Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, etwa bei der Behörde deines Aufenthaltsorts oder beim [Landesbeauftragten für den Datenschutz Niedersachsen](https://www.lfd.niedersachsen.de). Auf rein lokale Inhalte hat IT.nativ keinen Fernzugriff: Bearbeitung, Export und Löschung kannst du in der App vornehmen. Für Kopien bei Android-Sicherungs-, Cloud- oder anderen Anbietern nutze deren Einstellungen und Kontaktwege zusätzlich.
 
 ## 11. Änderungen
 
